@@ -22,6 +22,7 @@ We got accuracy of 76.75%, which is better than model when we used 2 CNN layers.
 We used model to predict first four images of the test data and to know whether predicted images are true we printed labels follow by.
 
 ![5](https://github.com/Dileep1111/DeepLearningICP5/blob/master/ScreenShots/ICP5py9.png?raw=true)
+['Cat','Ship', 'Ship', 'Airplane']
 
 Graph visualisation in tensor board:
 
